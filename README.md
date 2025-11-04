@@ -1,4 +1,6 @@
 # 🖼️ Image Steganography using LSB Algorithm & Secure File Hiding  
+<img width="1024" height="1024" alt="Gemini_Generated_Image_6o06iq6o06iq6o06" src="https://github.com/user-attachments/assets/4eef95c2-f224-4611-8adc-66e1548dbb27" />
+
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)  
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)  
